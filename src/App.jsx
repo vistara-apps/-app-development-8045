@@ -7,6 +7,8 @@ import Dashboard from './pages/Dashboard'
 import Upload from './pages/Upload'
 import Claims from './pages/Claims'
 import Photos from './pages/Photos'
+import Settings from './pages/Settings'
+import Help from './pages/Help'
 
 function App() {
   return (
@@ -18,6 +20,8 @@ function App() {
             <Route path="/upload" element={<Upload />} />
             <Route path="/photos" element={<Photos />} />
             <Route path="/claims" element={<Claims />} />
+            <Route path="/settings" element={<Settings />} />
+            <Route path="/help" element={<Help />} />
           </Routes>
         </Layout>
       </ClaimProvider>
